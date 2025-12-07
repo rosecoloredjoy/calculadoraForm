@@ -1,0 +1,11 @@
+C:\curso\Projetos\CalculadoraForm\CalculadoraForm\bin\Debug\CalculadoraForm.exe.config
+C:\curso\Projetos\CalculadoraForm\CalculadoraForm\bin\Debug\CalculadoraForm.exe
+C:\curso\Projetos\CalculadoraForm\CalculadoraForm\bin\Debug\CalculadoraForm.pdb
+C:\curso\Projetos\CalculadoraForm\CalculadoraForm\obj\Debug\CalculadoraForm.csproj.AssemblyReference.cache
+C:\curso\Projetos\CalculadoraForm\CalculadoraForm\obj\Debug\CalculadoraForm.Form1.resources
+C:\curso\Projetos\CalculadoraForm\CalculadoraForm\obj\Debug\CalculadoraForm.Properties.Resources.resources
+C:\curso\Projetos\CalculadoraForm\CalculadoraForm\obj\Debug\CalculadoraForm.csproj.GenerateResource.cache
+C:\curso\Projetos\CalculadoraForm\CalculadoraForm\obj\Debug\CalculadoraForm.csproj.CoreCompileInputs.cache
+C:\curso\Projetos\CalculadoraForm\CalculadoraForm\obj\Debug\CalculadoraForm.exe
+C:\curso\Projetos\CalculadoraForm\CalculadoraForm\obj\Debug\CalculadoraForm.pdb
+C:\curso\Projetos\CalculadoraForm\CalculadoraForm\obj\Debug\CalculadoraForm.exe.config
